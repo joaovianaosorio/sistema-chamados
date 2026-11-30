@@ -27,6 +27,7 @@ $meus_chamados = $stmt->fetchAll();
     <hr>
     
     <h3>Os Meus Chamados</h3>
+    <a href="novo_chamado.php"><button>Abrir Novo Chamado</button></a><br><br>
     <!-- O botão para abrir chamados virá depois no fluxo CRUD -->
     <table border="1">
         <tr>
