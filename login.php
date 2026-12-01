@@ -48,6 +48,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <p style="color: red;"><?php echo htmlspecialchars($erro); ?></p>
     <?php endif; ?>
     <form method="post" action="login.php">
+        <p>Ainda não tem conta? <a href="cadastro.php">Cadastre-se aqui</a></p>
         <label>E-mail:</label><br>
         <input type="email" name="email" required><br><br>
         
